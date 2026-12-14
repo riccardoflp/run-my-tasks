@@ -11,7 +11,7 @@ export function createStatusBarItem(context: vscode.ExtensionContext): vscode.St
 
   const item = vscode.window.createStatusBarItem(alignment, priority);
   item.text = '$(run) Tasks';
-  item.tooltip = 'Click to run a workspace task';
+  item.tooltip = 'Click to run a task or launch configuration';
   item.command = 'run-my-tasks.showTaskPicker';
   item.show();
 

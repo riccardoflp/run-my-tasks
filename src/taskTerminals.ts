@@ -3,7 +3,7 @@ import { runningTaskKeys, taskKey } from './taskIdentity';
 
 export type TerminalLocation = 'panel' | 'editor';
 
-// How the terminals open in the editor area: each in its own group side by side,
+// How the terminals open in the editor area: each in its own group, to the right or below,
 // all in one group beside the editors, or as tabs of the active group
 type EditorTerminalLayout = 'split' | 'group' | 'tab';
 

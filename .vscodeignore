@@ -7,8 +7,9 @@ node_modules/**
 **/*.ts
 !src/**/*.d.ts
 .vscode-test/**
-.vscode-test.mjs
+.vscode-test*.mjs
 out/test/**
 test-fixtures/**
 .claude/**
 .github/**
+resources/icon-marketplace.svg

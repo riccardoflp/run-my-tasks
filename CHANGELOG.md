@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Run Task**, **Stop Task** and **Move Up** / **Move Down** are no longer listed in the command palette, where they have no task or group to act on and failed
+
 ## [0.11.0] - 2026-11-28
 
 ### Added

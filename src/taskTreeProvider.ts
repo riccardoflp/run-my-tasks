@@ -590,7 +590,7 @@ export class GroupsTreeProvider implements vscode.TreeDataProvider<GroupsNode> {
       if (!showsProjects(this.shared)) {
         return this.groupItems(this.shared.scopes[0], this.rows(this.shared.scopes[0], tasks));
       }
-      // The projects shown (see ScmSelection); with a search, those with a match, or named as searched
+      // The projects shown (see ProjectChoice); with a search, those with a match, or named as searched
       const filter = this.shared.filter;
       return this.shared.scopes
         .filter(scope => this.shared.visibility.isScopeShown(scope))
@@ -697,7 +697,7 @@ export class TasksTreeProvider implements vscode.TreeDataProvider<TasksNode> {
     const runningKeys = runningTaskKeys(this.shared.pendingStop);
     const multiRoot = showsProjects(this.shared);
     // In a multi-root workspace the tasks are listed by origin, then by source; the search
-    // matches the origin too, and the folders of the repositories not selected in Source Control are hidden
+    // matches the origin too, and the folders of the projects not shown (see ProjectChoice) are hidden
     const tasks = allTasks.filter(t => {
       const origin = taskOrigin(t);
       if (multiRoot && origin.folder && !this.shared.visibility.isFolderShown(origin.folder)) { return false; }

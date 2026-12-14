@@ -297,6 +297,30 @@
           "when": "false"
         },
         {
+          "command": "run-my-tasks.runTaskFromTree",
+          "when": "false"
+        },
+        {
+          "command": "run-my-tasks.stopTaskFromTree",
+          "when": "false"
+        },
+        {
+          "command": "run-my-tasks.moveTaskUp",
+          "when": "false"
+        },
+        {
+          "command": "run-my-tasks.moveTaskDown",
+          "when": "false"
+        },
+        {
+          "command": "run-my-tasks.moveGroupUp",
+          "when": "false"
+        },
+        {
+          "command": "run-my-tasks.moveGroupDown",
+          "when": "false"
+        },
+        {
           "command": "run-my-tasks.debugLaunchFromTree",
           "when": "false"
         },
@@ -542,12 +566,12 @@
             "right"
           ],
           "default": "left",
-          "description": "Which side of the status bar to place the task runner button."
+          "description": "Which side of the status bar to place the task runner button. Applied when the window is reloaded."
         },
         "runMyTasks.statusBarPriority": {
           "type": "number",
           "default": 100,
-          "description": "Priority of the status bar item. Higher numbers appear further left (for Left alignment)."
+          "description": "Priority of the status bar item. Higher numbers appear further left (for Left alignment). Applied when the window is reloaded."
         },
         "runMyTasks.followScmSelection": {
           "type": "boolean",
@@ -570,7 +594,7 @@
             "Open the terminals of the tasks in the editor area, as editor tabs."
           ],
           "default": "panel",
-          "description": "Where the terminals of the tasks started from Run My Tasks open. The right-click menu of a task can run it in the other place."
+          "markdownDescription": "Where the terminals of the tasks started from Run My Tasks open. The right-click menu of a task can run it in the other place. Tasks whose `presentation.reveal` is not `always` keep their terminal in the panel."
         },
         "runMyTasks.editorTerminalLayout": {
           "type": "string",
@@ -579,13 +603,13 @@
             "group",
             "tab"
           ],
-          "enumDescriptions": [
+          "markdownEnumDescriptions": [
             "Split the editor area: each terminal opens in its own editor group, after the files you are working on and the other terminals, in the direction of `#runMyTasks.editorTerminalPosition#`.",
-            "Open all the terminals as tabs of one editor group, to the right of the files you are working on.",
+            "Open all the terminals as tabs of one editor group, next to the files you are working on, on the side of `#runMyTasks.editorTerminalPosition#`.",
             "Open the terminals as full tabs in the editor group you are working in, without creating a new group."
           ],
           "default": "split",
-          "description": "How the terminals of the tasks open in the editor area, when they open there."
+          "description": "How the terminals of the tasks open in the editor area, when they open there. With no file open they open as tabs."
         },
         "runMyTasks.editorTerminalPosition": {
           "type": "string",
@@ -593,7 +617,7 @@
             "right",
             "below"
           ],
-          "enumDescriptions": [
+          "markdownEnumDescriptions": [
             "The terminals open to the right of the files you are working on; with the `split` layout, each one to the right of the previous one.",
             "The terminals open below the files you are working on; with the `split` layout, each one below the previous one."
           ],
